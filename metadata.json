@@ -1,0 +1,5 @@
+{
+  "name": "Glamour AI Cosmetics",
+  "description": "A modern ecommerce website for cosmetic products, designed for both buyers and sellers. Sellers can manage their products and use AI to generate compelling descriptions. Buyers can browse, add items to their cart, and simulate a checkout.",
+  "requestFramePermissions": []
+}
